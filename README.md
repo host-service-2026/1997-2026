@@ -33,7 +33,7 @@ At the end of the 2026 financial year, Hazel Dooney formally concluded her caree
 
 [^1]: _Vogue Australia_ October 1999 p. 78, _Belle_ October–November 1999 p. 38, _Marie Claire_ October 1999 p. 131.
 
-[^2]: Reid, Michael. 'Sketching out a scorched canvas policy', _The Art Market_, _The Weekend Australian_, (day and month unknown) 2001.
+[^2]: Reid, Michael. 'Sketching out a scorched canvas policy', _The Art Market_, _The Weekend Australian_, 2001.
 
 [^3]: McDonald, John. 'Incident at William Creek', _The Australian Financial Review_, 28 November 2002 (p. 64): <https://www.afr.com/life-and-luxury/arts-and-culture/incident-at-william-creek-20021128-jkmbp>
 
