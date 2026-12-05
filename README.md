@@ -51,7 +51,7 @@ At the end of the 2026 financial year, Hazel Dooney formally concluded her caree
 
 [^10]: Condon, Matthew. 'Self portrait', _QWeekend_, _The Courier Mail_, 23–24 September 2006 (pp. 24-27).
 
-[^11]: Press, Clare. 'Australia’s Most Wanted', _Vogue Australia_, December 2007 (p. 238, p. 252).
+[^11]: Press, Clare. 'Australia’s Most Wanted', _Vogue Australia_, December 2007 (p. 238, p. 252). Photograph by Hugh Stewart; stylist Jennifer Smit; hair, makeup and grooming Sam Correy.
 
 [^12]: Christie's London Live Auction 7482, _Modern and Contemporary Australian Art Including Works by New Zealand and South African Artists_, closed 12 December 2007. _Sports Babe (Tennis)_, signed and dated 'DOONEY 2000' (lower left), enamel on board, unframed, 39½ x 59in. (100.3 x 149.8cm.), price realised 10,000 GBP (23,000 AUD approx.): <https://www.christies.com/en/lot/lot-5007638>
 
