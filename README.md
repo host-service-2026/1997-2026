@@ -8,7 +8,7 @@ In 2001 Dooney was included in _The Weekend Australian_ with Jeffrey Smart and o
 
 In 2003 Dooney commissioned the website hazeldooney.com.**[^6]** In 2004 she produced major artworks for a final solo exhibition as a represented artist. In 2005 she restructured her business to establish a direct-to-consumer model for fine art by connecting directly with the audience for her work via the internet, initially via email and a private newsletter disseminated via word of mouth.
 
-In July 2006, during a one-off exhibition with progressive gallerist Andy Dinan, Dooney was featured on the front page of the _Business_ section of _The Age_ newspaper in an article titled 'State-of-the-art selling rivals play to the galleries'.**[^7]** Of the art, critic Ashley Crawford wrote, "With her earlier work, one wondered whether she could in fact draw. _Venus in Hell_ removes all doubt."**[^8]** Also in July, Dooney began her blog, 'Self vs Self'. In August her first essay, 'Life Study', was published by _Griffith Review_, with an extract published in _The Australian Financial Review_ in September.**[^9]** Later the same month, a feature on Dooney was published in _The Courier Mail_’s magazine, _QWeekend_.**[^10]** The tagline on the cover read, "Why painter Hazel Dooney is her own best agent." 
+In July 2006, during a one-off exhibition with progressive gallerist Andy Dinan, Dooney was featured on the front page of the _Business_ section of _The Age_ newspaper in an article titled 'State-of-the-art selling rivals play to the galleries'.**[^7]** Of the art, critic Ashley Crawford wrote, "With her earlier work, one wondered whether she could in fact draw. _Venus in Hell_ removes all doubt."**[^8]** Also in July, Dooney began her blog, 'Self vs Self'. In August her first essay, 'Life Study', was published by _Griffith Review_, edited by Julianne Schultz. An extract published in _The Australian Financial Review_ in September.**[^9]** Later the same month, a feature on Dooney was published in _The Courier Mail_’s magazine, _QWeekend_.**[^10]** The tagline on the cover read, "Why painter Hazel Dooney is her own best agent." 
 
 Dooney's primary business model was to create new series of artworks, and produce new works for each series via private commission, which continued throughout her career. She used online and email publishing as her marketing, alongside engagement with media until 2014. As the internet evolved to better host images, Dooney expanded her marketing to include documentary-style photography and short videos, which she filmed and edited herself.
 
@@ -26,7 +26,7 @@ From 2018 to 2021 Dooney worked on an international private portrait commission.
 
 From 2022 to 2024 she wrote a column for _Coagula Art Journal_, founded and edited by American art critic Mat Gleason.**[^22]**
 
-In 2023 Dooney’s essay 'The future of art fraud' was published by _Griffith Review_ and she completed a major portrait of writer and art critic, Neha Kale.**[^23] [^24]** From 2024 she worked on major private portrait commissions and developed the concept and digital strategy for _Everything the artworld doesn't want you to know_, a direct-subscription publication for Australia's leading art critic, John McDonald.**[^25]**
+In 2023 Dooney’s essay 'The future of art fraud' was published by _Griffith Review_ , edited by Carody Culver. She also completed a major portrait of writer and art critic, Neha Kale.**[^23] [^24]** From 2024 Dooney worked on major private portrait commissions and developed the concept and digital strategy for _Everything the artworld doesn't want you to know_, a direct-subscription publication for Australia's leading art critic, John McDonald.**[^25]**
 
 At the end of the 2026 financial year, Hazel Dooney formally concluded her career as an artist and essayist, deleted all social media accounts and finalised all business operations in alignment with Australian Taxation Office requirements.
 
@@ -47,7 +47,7 @@ At the end of the 2026 financial year, Hazel Dooney formally concluded her caree
 
 [^8]: Crawford, Ashley. 'Hazel Dooney', _The Sunday Age Preview_, 16 July 2006 (p. 25): <https://www.theage.com.au/entertainment/art-and-design/hazel-dooney-and-creed-ohanlon-20060717-ge2qd9.html> 
 
-[^9]: Dooney, Hazel. 'Life Study', _The Next Big Thing_, _Griffith REVIEW_ Edition 13 (Ed. Julianne Schultz), 13 August 2006 (pp. 275-283). ISBN: 9780733319389. Extract retitled 'In front is a precipice, behind are wolves: Hazel Dooney walks the razor's edge between respect and celebrity in today's art world', published in _The Australian Financial Review_, 15 September 2006 (pp. 6-7): <https://www.afr.com/life-and-luxury/arts-and-culture/in-front-is-a-precipice-behind-are-wolves-20060915-jf6at>
+[^9]: Dooney, Hazel. 'Life Study', _The Next Big Thing_, _Griffith REVIEW_ Edition 13 (Ed. Julianne Schultz), 13 August 2006 (pp. 275-283). ISBN: 9780733319389. Extract retitled 'In front is a precipice, behind are wolves: Hazel Dooney walks the razor's edge between respect and celebrity in today's art world', published in _The Australian Financial Review_ (Ed. Glenn Burge), 15 September 2006 (pp. 6-7): <https://www.afr.com/life-and-luxury/arts-and-culture/in-front-is-a-precipice-behind-are-wolves-20060915-jf6at>
 
 [^10]: Condon, Matthew. 'Self portrait', _QWeekend_, _The Courier Mail_, 23–24 September 2006 (pp. 24-27).
 
@@ -65,7 +65,7 @@ At the end of the 2026 financial year, Hazel Dooney formally concluded her caree
 
 [^17]: Dooney, Hazel. 'Broken', _The Best Australian Essays 2013_ (Ed. Robert Manne). Published by Black Inc., November 2013: (pp. 21-31). ISBN: 9781863956253. 
 
-[^18]: Extract of 'Broken' published as 'Bad Education' in _Good Weekend_ magazine in _The Age_ and _The Sydney Morning Herald_ newspapers, 13 April 2013. 
+[^18]: Extract of 'Broken' published as 'Bad Education' in _Good Weekend_ magazine (Ed. Ben Naparstek) in _The Age_ and _The Sydney Morning Herald_ newspapers, 13 April 2013. 
 
 [^19]: Laws that failed to protect Queensland school students aged 16 and 17 were changed by the _Criminal Justice Legislation (Sexual Violence and Other Matters) Amendment Act 2024_, implemented on 20 September 2025: <https://www.qld.gov.au/justice/crime-and-criminal-history/crime/sex-offences-with-minors>
 
