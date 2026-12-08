@@ -73,11 +73,11 @@ At the end of the 2026 financial year, Hazel Dooney formally concluded her caree
 
 [^21]: Biographical profiles published in 2013 contained inaccuracies regarding Hazel Dooney's medical history, incorrectly citing a bipolar diagnosis at age 16 and in 2000 without medical verification. Following these publications Dooney also concluded her association with O'Hanlon, who was not her representative.
 
-[^22]: Dooney, Hazel. 'Chaptered Narrative Column', _Coagula Art Journal_, founded and edited by Mat Gleason. 6 April 2022 to 8 July 2024: <https://coagula.com/author/hazel-dooney>
+[^22]: Dooney, Hazel. 'Chaptered Narrative Column', _Coagula Art Journal_, founded and edited by Mat Gleason. 6 April 2022 to 8 July 2024.
 
 [^23]: Dooney, Hazel. 'The future of art fraud', _Counterfeit Culture_, _Griffith Review_ Edition 79 (Ed. Carody Culver). 7 February 2023 (pp. 111-117). ISBN: 978-1-922212-80-1.
 
-[^24]: _Portrait of Neha Kale_, Hazel Dooney 2023. Acrylic on linen with cedar stretcher, 54 x 54in. (137.16 x 137.16cm.): <https://coagula.com/2023/07/24/the-more-complex-reconnections-made-me-more-optimistic>
+[^24]: _Portrait of Neha Kale_, Hazel Dooney 2023. Acrylic on linen with cedar stretcher, 54 x 54in. (137.16 x 137.16cm.).
 
 [^25]: McDonald, John. _Everything the artworld doesn't want you to know_. Concept and digital strategy by Hazel Dooney, 2024: <https://www.everythingthe.com>
 
