@@ -75,7 +75,7 @@ At the end of the 2026 financial year, Hazel Dooney formally concluded her caree
 
 [^22]: Biographical profiles published in 2013 contained inaccuracies regarding Hazel Dooney's medical history, incorrectly citing a bipolar diagnosis at age 16 and in 2000 without medical verification. Following these publications Dooney also concluded her association with O'Hanlon, who was not her representative.
 
-[^23]: Smith, Aliki. 'Hazel Dooney', _She Shoots Film_ Issue No. 3 _Metamorphosis_ (Ed. Aliki Smith; Senior Ed. Nina De Goldi Way), December 2018 (pp. 76-85 and back cover).
+[^23]: Smith, Aliki. 'Hazel Dooney', _She Shoots Film_ Issue No. 3 _Metamorphosis_ (Ed. Aliki Smith; Senior Ed. Nina De Goldi Way), December 2018 (pp. 76-85 and back cover): <https://web.archive.org/web/20261215233843/https://www.sheshootsfilm.photography/magazine>
 
 [^24]: Mat Gleason, Episode 1; 
 Rona Green, Episode 4: <https://web.archive.org/web/20261215220524/https://ronagreenblog.com/2020/11/29/rona-featured-on-the-hazel-dooney-podcast/> ; 
