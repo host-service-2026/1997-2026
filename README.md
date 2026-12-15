@@ -77,7 +77,7 @@ At the end of the 2026 financial year, Hazel Dooney formally concluded her caree
 
 [^23]: Mat Gleason, Episode 1; Rona Green, Episode 4: <https://web.archive.org/web/20261215220524/https://ronagreenblog.com/2020/11/29/rona-featured-on-the-hazel-dooney-podcast/> ; Frances Borzello, Episode 6: <https://web.archive.org/web/20261215220829/https://www.francesborzello.co.uk/talks/> ; Bruce Sterling, Episode 10: <https://web.archive.org/web/20261215222247/https://exileonmoanstreet.blogspot.com/2021/03/the-hazel-dooney-podcast-10-bruce.html>
 
-[^24]: Dooney, Hazel. 'Chaptered Narrative Column', _Coagula Art Journal_, founded and edited by Mat Gleason. 6 April 2022 to 8 July 2024.
+[^24]: Dooney, Hazel. 'Chaptered Narrative Column', _Coagula Art Journal_, founded and edited by Mat Gleason. 6 April 2022 to 8 July 2024: <https://web.archive.org/web/20250906001100/https://coagula.com/author/hazel-dooney/>
 
 [^25]: Dooney, Hazel. 'The future of art fraud', _Counterfeit Culture_, _Griffith Review_ Edition 79 (Ed. Carody Culver). 7 February 2023 (pp. 111-117). ISBN: 978-1-922212-80-1.
 
