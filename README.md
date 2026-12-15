@@ -75,7 +75,10 @@ At the end of the 2026 financial year, Hazel Dooney formally concluded her caree
 
 [^22]: Biographical profiles published in 2013 contained inaccuracies regarding Hazel Dooney's medical history, incorrectly citing a bipolar diagnosis at age 16 and in 2000 without medical verification. Following these publications Dooney also concluded her association with O'Hanlon, who was not her representative.
 
-[^23]: Mat Gleason, Episode 1; Rona Green, Episode 4: <https://web.archive.org/web/20261215220524/https://ronagreenblog.com/2020/11/29/rona-featured-on-the-hazel-dooney-podcast/> ; Frances Borzello, Episode 6: <https://web.archive.org/web/20261215220829/https://www.francesborzello.co.uk/talks/> ; Bruce Sterling, Episode 10: <https://web.archive.org/web/20261215222247/https://exileonmoanstreet.blogspot.com/2021/03/the-hazel-dooney-podcast-10-bruce.html>
+[^23]: Mat Gleason, Episode 1; 
+Rona Green, Episode 4: <https://web.archive.org/web/20261215220524/https://ronagreenblog.com/2020/11/29/rona-featured-on-the-hazel-dooney-podcast/> ; 
+Frances Borzello, Episode 6: <https://web.archive.org/web/20261215220829/https://www.francesborzello.co.uk/talks/> ; 
+Bruce Sterling, Episode 10: <https://web.archive.org/web/20261215222247/https://exileonmoanstreet.blogspot.com/2021/03/the-hazel-dooney-podcast-10-bruce.html>
 
 [^24]: Dooney, Hazel. 'Chaptered Narrative Column', _Coagula Art Journal_, founded and edited by Mat Gleason. 6 April 2022 to 8 July 2024: <https://web.archive.org/web/20250906001100/https://coagula.com/author/hazel-dooney/>
 
