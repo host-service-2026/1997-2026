@@ -24,9 +24,9 @@ From 2014 Dooney restructured to reduce her public profile, disengaging from int
 
 From 2018 to 2021 Dooney worked on an international private portrait commission. In response to the sitter, her figurative work became nuanced and incorporated landscape backgrounds. Until late 2022, she developed new abstract work exploring the way colour changes in natural light under the patronage of entrepreneur, investor and corporate advisor Mark Carnegie.
 
-From 2022 to 2024 she wrote a column for _Coagula Art Journal_, founded and edited by American art critic Mat Gleason.**[^23]**
+From 2020 to 2022 she hosted the podcast Art and an undistracted conversation, alternating women artists with high profile guests including science fiction author Bruce Sterling, a founder of cyberpunk, and British art critic and author Frances Borzello.**[^23]** From 2022 to 2024 she wrote a column for _Coagula Art Journal_, founded and edited by American art critic Mat Gleason.**[^24]**
 
-In 2023 Dooney’s essay 'The future of art fraud' was published by _Griffith Review_, edited by Carody Culver. She also completed a major portrait of writer and art critic, Neha Kale.**[^24] [^25]** From 2024 Dooney worked on major private portrait commissions and developed the concept and digital strategy for _Everything the artworld doesn't want you to know_, a direct-subscription publication for Australia's leading art critic, John McDonald.**[^26]**
+In 2023 Dooney’s essay 'The future of art fraud' was published by _Griffith Review_, edited by Carody Culver. She also completed a major portrait of writer and art critic, Neha Kale.**[^25] [^26]** From 2024 Dooney worked on major private portrait commissions and developed the concept and digital strategy for _Everything the artworld doesn't want you to know_, a direct-subscription publication for Australia's leading art critic, John McDonald.**[^27]**
 
 At the end of the 2026 financial year, Hazel Dooney formally concluded her career as an artist and essayist, deleted all social media accounts and finalised all business operations in alignment with Australian Taxation Office requirements.
 
@@ -75,12 +75,14 @@ At the end of the 2026 financial year, Hazel Dooney formally concluded her caree
 
 [^22]: Biographical profiles published in 2013 contained inaccuracies regarding Hazel Dooney's medical history, incorrectly citing a bipolar diagnosis at age 16 and in 2000 without medical verification. Following these publications Dooney also concluded her association with O'Hanlon, who was not her representative.
 
-[^23]: Dooney, Hazel. 'Chaptered Narrative Column', _Coagula Art Journal_, founded and edited by Mat Gleason. 6 April 2022 to 8 July 2024.
+[^23]: Rona Green, Episode 4: <https://web.archive.org/web/20261215220524/https://ronagreenblog.com/2020/11/29/rona-featured-on-the-hazel-dooney-podcast/> ; Frances Borzello, Episode 6: <https://web.archive.org/web/20261215220829/https://www.francesborzello.co.uk/talks/> ; Bruce Sterling, Episode 10: <https://web.archive.org/web/20261215222247/https://exileonmoanstreet.blogspot.com/2021/03/the-hazel-dooney-podcast-10-bruce.html>
 
-[^24]: Dooney, Hazel. 'The future of art fraud', _Counterfeit Culture_, _Griffith Review_ Edition 79 (Ed. Carody Culver). 7 February 2023 (pp. 111-117). ISBN: 978-1-922212-80-1.
+[^24]: Dooney, Hazel. 'Chaptered Narrative Column', _Coagula Art Journal_, founded and edited by Mat Gleason. 6 April 2022 to 8 July 2024.
 
-[^25]: _Portrait of Neha Kale_, Hazel Dooney 2023. Acrylic on linen with cedar stretcher, 54 x 54in. (137.16 x 137.16cm.).
+[^25]: Dooney, Hazel. 'The future of art fraud', _Counterfeit Culture_, _Griffith Review_ Edition 79 (Ed. Carody Culver). 7 February 2023 (pp. 111-117). ISBN: 978-1-922212-80-1.
 
-[^26]: McDonald, John. _Everything the artworld doesn't want you to know_. Concept and digital strategy by Hazel Dooney, 2024: <https://www.everythingthe.com>
+[^26]: _Portrait of Neha Kale_, Hazel Dooney 2023. Acrylic on linen with cedar stretcher, 54 x 54in. (137.16 x 137.16cm.).
+
+[^27]: McDonald, John. _Everything the artworld doesn't want you to know_. Concept and digital strategy by Hazel Dooney, 2024: <https://www.everythingthe.com>
 
 
