@@ -20,20 +20,20 @@ In 2013 her essay 'Broken' was published by _Griffith Review_ and included in _T
 
 Also in 2013, Lord Mayor Robert Doyle invited Dooney to create a public artwork for The City of Melbourne after reading her blog. The 15 metre text-based mural, _Ten Dicta for Young Women Who Are Artists_, was located on Royal Lane, off Bourke Street in Melbourne’s CBD, and remained beyond the initial agreement to 2019.**[^21]**
 
-From 2014 Dooney restructured to reduce her public profile, disengaging from interviews with media due to sensationalism and factually inaccurate 2013 profiles – including unverified claims regarding her medical history.**[^22]** Instead, she expanded her direct-to-audience writing to increase asset scarcity and further tailored private stakeholder communications.
+From 2014 Dooney restructured to reduce her public profile, disengaging from interviews with media due to sensationalism and factually inaccurate 2013 profiles – including unverified claims regarding her medical history.**[^22]** Instead, she expanded her direct-to-audience writing to increase asset scarcity and further tailored private stakeholder communications. Dooney accepted one interview, in 2017, with independent women's photography journal _She Shoots Film_.**[^23]** 
 
 From 2018 to 2021 Dooney worked on an international private portrait commission. In response to the sitter, her figurative work became nuanced and incorporated landscape backgrounds. Until late 2022, she developed new abstract work exploring the way colour changes in natural light under the patronage of entrepreneur, investor and corporate advisor Mark Carnegie.
 
-From 2020 to 2022 she hosted the podcast Art and an undistracted conversation, alternating women artists with high profile guests including science fiction author Bruce Sterling, a founder of cyberpunk, and British art critic and author Frances Borzello.**[^23]** From 2022 to 2024 she wrote a column for _Coagula Art Journal_, founded and edited by American art critic Mat Gleason.**[^24]**
+From 2020 to 2022 she hosted the podcast Art and an undistracted conversation, alternating women artists with high profile guests including science fiction author Bruce Sterling, a founder of cyberpunk, and British art critic and author Frances Borzello.**[^24]** From 2022 to 2024 she wrote a column for _Coagula Art Journal_, founded and edited by American art critic Mat Gleason.**[^25]**
 
-In 2023 Dooney’s essay 'The future of art fraud' was published by _Griffith Review_, edited by Carody Culver. She also completed a major portrait of writer and art critic Neha Kale.**[^25] [^26]** From 2024 Dooney worked on major private portrait commissions and developed the concept and digital strategy for _Everything the artworld doesn't want you to know_, a direct-subscription publication for Australia's leading art critic, John McDonald.**[^27]**
+In 2023 Dooney’s essay 'The future of art fraud' was published by _Griffith Review_, edited by Carody Culver. She also completed a major portrait of writer and art critic Neha Kale.**[^26] [^27]** From 2024 Dooney worked on major private portrait commissions and developed the concept and digital strategy for _Everything the artworld doesn't want you to know_, a direct-subscription publication for Australia's leading art critic, John McDonald.**[^28]**
 
 At the end of the 2026 financial year, Hazel Dooney formally concluded her career as an artist and essayist, deleted all social media accounts and finalised all business operations in alignment with Australian Taxation Office requirements.
 
 
-[^1]: 'Hazy Days on La Trobe', _Westside News_ 29 October 1997 p. 1.
+[^1]: 'Hazy Days on La Trobe', _Westside News_ 29 October 1997 (p. 1).
 
-[^2]: _Vogue Australia_ October 1999 p. 78, _Belle_ October–November 1999 p. 38, _Marie Claire_ October 1999 p. 131.
+[^2]: _Vogue Australia_ October 1999 p. 78, _Belle_ October–November 1999 p. 38, _Marie Claire_ October 1999 (p. 131).
 
 [^3]: Reid, Michael. 'Sketching out a scorched canvas policy', _The Art Market_, _The Weekend Australian_, 2001.
 
@@ -51,7 +51,7 @@ At the end of the 2026 financial year, Hazel Dooney formally concluded her caree
 
 [^10]: Dooney, Hazel. 'Life Study', _The Next Big Thing_, _Griffith REVIEW_ Edition 13 (Ed. Julianne Schultz), 13 August 2006 (pp. 275-283). ISBN: 9780733319389. Extract retitled 'In front is a precipice, behind are wolves: Hazel Dooney walks the razor's edge between respect and celebrity in today's art world', published in _The Australian Financial Review_ (Ed. Glenn Burge), 15 September 2006 (pp. 6-7): <https://www.afr.com/life-and-luxury/arts-and-culture/in-front-is-a-precipice-behind-are-wolves-20060915-jf6at>
 
-[^11]: Condon, Matthew. 'Self portrait', _QWeekend_, _The Courier Mail_, 23–24 September 2006 (pp. 24-27).
+[^11]: Condon, Matthew. 'Self portrait', _QWeekend_, _The Courier Mail_, 23–24 September 2006 (pp. 24-27). Photograph by Russell Shakespeare.
 
 [^12]: Press, Clare. 'Australia’s Most Wanted', _Vogue Australia_, December 2007 (p. 238, p. 252). Photograph by Hugh Stewart; stylist Jennifer Smit; hair, makeup and grooming Sam Correy.
 
@@ -75,17 +75,19 @@ At the end of the 2026 financial year, Hazel Dooney formally concluded her caree
 
 [^22]: Biographical profiles published in 2013 contained inaccuracies regarding Hazel Dooney's medical history, incorrectly citing a bipolar diagnosis at age 16 and in 2000 without medical verification. Following these publications Dooney also concluded her association with O'Hanlon, who was not her representative.
 
-[^23]: Mat Gleason, Episode 1; 
+[^23]: Smith, Aliki. 'Hazel Dooney', _She Shoots Film_ Issue No. 3 _Metamorphosis_ (Ed. Aliki Smith; Senior Ed. Nina De Goldi Way), December 2018 (pp. 76-85 and back cover).
+
+[^24]: Mat Gleason, Episode 1; 
 Rona Green, Episode 4: <https://web.archive.org/web/20261215220524/https://ronagreenblog.com/2020/11/29/rona-featured-on-the-hazel-dooney-podcast/> ; 
 Frances Borzello, Episode 6: <https://web.archive.org/web/20261215220829/https://www.francesborzello.co.uk/talks/> ; 
 Bruce Sterling, Episode 10: <https://web.archive.org/web/20261215222247/https://exileonmoanstreet.blogspot.com/2021/03/the-hazel-dooney-podcast-10-bruce.html>
 
-[^24]: Dooney, Hazel. 'Chaptered Narrative Column', _Coagula Art Journal_, founded and edited by Mat Gleason. 6 April 2022 to 8 July 2024: <https://web.archive.org/web/20250906001100/https://coagula.com/author/hazel-dooney/>
+[^25]: Dooney, Hazel. 'Chaptered Narrative Column', _Coagula Art Journal_, founded and edited by Mat Gleason. 6 April 2022 to 8 July 2024: <https://web.archive.org/web/20250906001100/https://coagula.com/author/hazel-dooney/>
 
-[^25]: Dooney, Hazel. 'The future of art fraud', _Counterfeit Culture_, _Griffith Review_ Edition 79 (Ed. Carody Culver). 7 February 2023 (pp. 111-117). ISBN: 978-1-922212-80-1.
+[^26]: Dooney, Hazel. 'The future of art fraud', _Counterfeit Culture_, _Griffith Review_ Edition 79 (Ed. Carody Culver). 7 February 2023 (pp. 111-117). ISBN: 978-1-922212-80-1.
 
-[^26]: _Portrait of Neha Kale_, Hazel Dooney 2023. Acrylic on linen with cedar stretcher, 54 x 54in. (137.16 x 137.16cm.).
+[^27]: _Portrait of Neha Kale_, Hazel Dooney 2023. Acrylic on linen with cedar stretcher, 54 x 54in. (137.16 x 137.16cm.).
 
-[^27]: McDonald, John. _Everything the artworld doesn't want you to know_. Concept and digital strategy by Hazel Dooney, 2024: <https://www.everythingthe.com>
+[^28]: McDonald, John. _Everything the artworld doesn't want you to know_. Concept and digital strategy by Hazel Dooney, 2024: <https://www.everythingthe.com>
 
 
