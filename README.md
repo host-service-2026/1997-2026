@@ -28,7 +28,7 @@ From 2020 to 2022 she hosted the podcast _Art and an undistracted conversation_,
 
 In 2023 Dooney’s essay 'The future of art fraud' was published by _Griffith Review_, edited by Carody Culver.**[^26]** She also completed a major portrait of writer and art critic Neha Kale.**[^27]** 
 
-From 2024 Dooney developed the concept and digital strategy for _Everything the artworld doesn't want you to know_ – a direct-subscription publication for Australia's leading art critic, John McDonald – and worked on major private portrait commissions..**[^28]** 
+From 2024 Dooney developed the concept and digital strategy for _Everything the artworld doesn't want you to know_ – a direct-subscription publication for Australia's leading art critic, John McDonald – and worked on major private portrait commissions.**[^28]** 
 
 At the end of the 2026 financial year, Hazel Dooney formally concluded her career as an artist and essayist, deleted all social media accounts and finalised all business operations in alignment with Australian Taxation Office requirements.
 
