@@ -20,7 +20,7 @@ In 2013 her essay 'Broken' was published by _Griffith Review_ and included in _T
 
 Also in 2013, Lord Mayor Robert Doyle invited Dooney to create a public artwork for The City of Melbourne after reading her blog. The 15 metre text-based mural, _Ten Dicta for Young Women Who Are Artists_, was located on Royal Lane, off Bourke Street in Melbourne’s CBD, and remained beyond the initial agreement to 2019.**[^21]**
 
-From 2014 Dooney restructured to reduce her public profile, disengaging from interviews with media due to sensationalism and factually inaccurate 2013 profiles – including unverified claims regarding her medical history.**[^22]** Instead, she expanded her direct-to-audience writing to increase asset scarcity and further tailored private stakeholder communications. Dooney accepted one interview, in 2018, with independent publisher _She Shoots Film_.**[^23]** 
+From 2014 Dooney restructured to reduce her public profile, disengaging from interviews with media due to sensationalism and factually inaccurate 2013 profiles – including unverified claims regarding her medical history.**[^22]** Instead, she expanded her direct-to-audience writing to increase asset scarcity and further tailored private stakeholder communications. Dooney accepted one interview, in 2018, with independent women’s photography magazine _She Shoots Film_.**[^23]** 
 
 From 2018 to 2021 Dooney worked on an international private portrait commission. In response to the sitter, her figurative work became nuanced and incorporated landscape backgrounds. Until late 2022, she developed new abstract work exploring the way colour changes in natural light under the patronage of entrepreneur, investor and corporate advisor Mark Carnegie.
 
