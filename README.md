@@ -77,7 +77,7 @@ At the end of the 2026 financial year, Hazel Dooney formally concluded her caree
 
 [^23]: Smith, Aliki. 'Hazel Dooney', _She Shoots Film_ Issue No. 3 _Metamorphosis_ (Ed. Aliki Smith; Senior Ed. Nina De Goldi Way), December 2018 (pp. 76-85 and back cover): <https://web.archive.org/web/20261215233843/https://www.sheshootsfilm.photography/magazine>
 
-[^24]: Mat Gleason, Episode 1; Rona Green, Episode 4: <https://web.archive.org/web/20261215220524/https://ronagreenblog.com/2020/11/29/rona-featured-on-the-hazel-dooney-podcast/> ; Frances Borzello, Episode 6: <https://web.archive.org/web/20261215220829/https://www.francesborzello.co.uk/talks/> ; Bruce Sterling, Episode 10: <https://web.archive.org/web/20261215222247/https://exileonmoanstreet.blogspot.com/2021/03/the-hazel-dooney-podcast-10-bruce.html>
+[^24]: Mat Gleason, Episode 1; Carol-Anne McFarlane, Episode 2: <https://web.archive.org/web/20261216004045/https://www.cmcfarlaneart.com/2020/11/18/conversation-with-hazel-dooney/> ; Rona Green, Episode 4: <https://web.archive.org/web/20261215220524/https://ronagreenblog.com/2020/11/29/rona-featured-on-the-hazel-dooney-podcast/> ; Frances Borzello, Episode 6: <https://web.archive.org/web/20261215220829/https://www.francesborzello.co.uk/talks/> ; Bruce Sterling, Episode 10: <https://web.archive.org/web/20261215222247/https://exileonmoanstreet.blogspot.com/2021/03/the-hazel-dooney-podcast-10-bruce.html>
 
 [^25]: Dooney, Hazel. 'Chaptered Narrative Column', _Coagula Art Journal_, founded and edited by Mat Gleason. 6 April 2022 to 8 July 2024: <https://web.archive.org/web/20250906001100/https://coagula.com/author/hazel-dooney/>
 
