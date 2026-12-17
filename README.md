@@ -24,7 +24,7 @@ From 2014 Dooney restructured to reduce her public profile, disengaging from int
 
 From 2018 to 2021 Dooney worked on an international private portrait commission. In response to the sitter, her figurative work became nuanced and incorporated landscape backgrounds. Until late 2022, she developed new abstract work exploring the way colour changes in natural light under the patronage of entrepreneur, investor and corporate advisor Mark Carnegie.
 
-From 2020 to 2022 she hosted the podcast _Art and an undistracted conversation_, alternating women artists with high profile guests including American author, journalist, editor and critic Bruce Sterling – a founder of cyberpunk – and British art critic and author Frances Borzello.**[^24]** From 2022 to 2024 she wrote a column for _Coagula Art Journal_, founded and edited by American art critic Mat Gleason, who was the first podcast guest.**[^25]**
+From 2020 to 2022 she hosted the podcast _Art and an undistracted conversation_, alternating women artists with high profile guests including American art critic Mat Gleason; American author, journalist, editor and critic a co-founder founder of cyberpunk, Bruce Sterling; and British art critic and author Frances Borzello.**[^24]** From 2022 to 2024 she wrote a column for _Coagula Art Journal_, founded and edited by Gleason.**[^25]**
 
 In 2023 Dooney’s essay 'The future of art fraud' was published by _Griffith Review_, edited by Carody Culver.**[^26]** She also completed a major portrait of writer and art critic Neha Kale.**[^27]** 
 
