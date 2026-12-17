@@ -24,7 +24,7 @@ From 2014 Dooney restructured to reduce her public profile, disengaging from int
 
 From 2018 to 2021 Dooney worked on an international private portrait commission. In response to the sitter, her figurative work became nuanced and incorporated landscape backgrounds. Until late 2022, she developed new abstract work exploring the way colour changes in natural light under the patronage of entrepreneur, investor and corporate advisor Mark Carnegie.
 
-From 2020 to 2022 she hosted the podcast _Art and an undistracted conversation_, alternating women artists with high-profile guests including American art critic Mat Gleason; American author, journalist, editor and critic Bruce Sterling – a founder of cyberpunk; and British art critic and author Frances Borzello.**[^24]** From 2022 to 2024 she wrote a column for _Coagula Art Journal_, founded and edited by Gleason.**[^25]**
+From 2020 to 2022 she hosted the podcast _Art and an undistracted conversation_, alternating women artists with high-profile guests including American art critic Mat Gleason; Caribbean writer, critic and editor of literary magazine _PREE_ Annie Paul; American author, journalist, editor and critic Bruce Sterling – a founder of cyberpunk; and British art critic and author Frances Borzello.**[^24]** From 2022 to 2024 she wrote a column for _Coagula Art Journal_, founded and edited by Gleason.**[^25]**
 
 In 2023 Dooney’s essay 'The future of art fraud' was published by _Griffith Review_, edited by Carody Culver.**[^26]** She also completed a major portrait of writer and art critic Neha Kale.**[^27]** 
 
@@ -79,7 +79,7 @@ At the end of the 2026 financial year, Hazel Dooney formally concluded her caree
 
 [^23]: Smith, Aliki. 'Hazel Dooney', _She Shoots Film_ Issue No. 3 _Metamorphosis_ (Ed. Aliki Smith; Senior Ed. Nina De Goldi Way), December 2018 (pp. 76-85 and back cover): <https://web.archive.org/web/20261215233843/https://www.sheshootsfilm.photography/magazine>
 
-[^24]: Mat Gleason, Episode 1; Carol-Anne McFarlane, Episode 2: <https://web.archive.org/web/20261216004045/https://www.cmcfarlaneart.com/2020/11/18/conversation-with-hazel-dooney/> ; Rona Green, Episode 4: <https://web.archive.org/web/20261215220524/https://ronagreenblog.com/2020/11/29/rona-featured-on-the-hazel-dooney-podcast/> ; Frances Borzello, Episode 6: <https://web.archive.org/web/20261215220829/https://www.francesborzello.co.uk/talks/> ; Bruce Sterling, Episode 10: <https://web.archive.org/web/20261215222247/https://exileonmoanstreet.blogspot.com/2021/03/the-hazel-dooney-podcast-10-bruce.html>
+[^24]: Mat Gleason, Episode 1; Carol-Anne McFarlane, Episode 2: <https://web.archive.org/web/20261216004045/https://www.cmcfarlaneart.com/2020/11/18/conversation-with-hazel-dooney/> ; Rona Green, Episode 4: <https://web.archive.org/web/20261215220524/https://ronagreenblog.com/2020/11/29/rona-featured-on-the-hazel-dooney-podcast/> ; Annine Paul, Episode 5: <https://web.archive.org/web/20261217020908/https://anniepaul.net/tag/hazel-dooney/> ; Frances Borzello, Episode 6: <https://web.archive.org/web/20261215220829/https://www.francesborzello.co.uk/talks/> ; Bruce Sterling, Episode 10: <https://web.archive.org/web/20261215222247/https://exileonmoanstreet.blogspot.com/2021/03/the-hazel-dooney-podcast-10-bruce.html>
 
 [^25]: Dooney, Hazel. 'Chaptered Narrative Column', _Coagula Art Journal_, founded and edited by Mat Gleason. 6 April 2022 to 8 July 2024: <https://web.archive.org/web/20250906001100/https://coagula.com/author/hazel-dooney/>
 
