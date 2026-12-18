@@ -35,7 +35,7 @@ At the end of the 2026 financial year, Hazel Dooney formally concluded her caree
 
 [^1]: 'Hazy Days on La Trobe', _Westside News_ 29 October 1997 (p. 1).
 
-[^2]: _Vogue Australia_ October 1999 p. 78, _Belle_ October–November 1999 p. 38, _Marie Claire_ October 1999 (p. 131).
+[^2]: _Vogue Australia_ (Ed. Kirstie Clements) October 1999 p. 78, _Belle_ (Ed. Neale Whitaker) October–November 1999 p. 38, _Marie Claire_ (Ed. Jackie Frank) October 1999 (p. 131).
 
 [^3]: Reid, Michael. 'Sketching out a scorched canvas policy', _The Art Market_, _The Weekend Australian_, 2001.
 
