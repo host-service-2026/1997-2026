@@ -37,7 +37,7 @@ At the end of the 2026 financial year, Hazel Dooney formally concluded her caree
 <p align="center">
 <img width="100%" alt="Detail of Neha Kale portrait by Hazel Dooney 2023" src="https://github.com/user-attachments/assets/9a4874d5-319c-490b-ab38-1dd6a8e41e54" />
   <br>
-  <sub><em>Portrait of Neha Kale</em> (detail, while in progress), Hazel Dooney 2023. Acrylic on linen with cedar stretcher, 54 x 54in. (137.16 x 137.16cm.)</sub>
+  <sub><em>Portrait of Neha Kale</em> (detail, while in progress), Hazel Dooney 2023. Acrylic on linen with museum-grade cedar stretcher, 54 x 54in. (137.16 x 137.16cm.)</sub>
 </p>
 
 
