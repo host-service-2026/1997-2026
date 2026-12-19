@@ -34,6 +34,8 @@ From 2024 Dooney developed the concept and digital strategy for _Everything the 
 
 At the end of the 2026 financial year, Hazel Dooney formally concluded her career as an artist and essayist, deleted all social media accounts and finalised all business operations in alignment with Australian Taxation Office requirements.
 
+<img width="1280" height="960" alt="Detail of Neha Kale portrait by Hazel Dooney 2023" src="https://github.com/user-attachments/assets/9a4874d5-319c-490b-ab38-1dd6a8e41e54" />
+
 
 [^1]: 'Hazy Days on La Trobe', _Westside News_ 29 October 1997 (p. 1).
 
