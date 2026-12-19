@@ -26,7 +26,7 @@ From 2018 to 2021 Dooney worked on an international private portrait commission.
 
 From 2020 to 2022 she hosted the podcast _Art and an undistracted conversation_, alternating women artists with high-profile guests including American art critic Mat Gleason; Caribbean writer, critic and editor of literary magazine _PREE_ Annie Paul; American author, journalist, editor and critic Bruce Sterling – a founder of cyberpunk; and British art critic and author Frances Borzello.**[^24]** 
 
-From 2022 to 2024 she wrote a column for _Coagula Art Journal_, founded and edited by Gleason.**[^25]**
+From 2022 to 2024 Dooney wrote a chaptered narrative column for _Coagula Art Journal_, founded and edited by Gleason.**[^25]**
 
 In 2023 Dooney’s essay 'The future of art fraud' was published by _Griffith Review_, edited by Carody Culver.**[^26]** She also completed a major portrait of writer and art critic Neha Kale.**[^27]** 
 
