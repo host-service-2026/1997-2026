@@ -36,6 +36,11 @@ At the end of the 2026 financial year, Hazel Dooney formally concluded her caree
 
 <img width="1280" height="960" alt="Detail of Neha Kale portrait by Hazel Dooney 2023" src="https://github.com/user-attachments/assets/9a4874d5-319c-490b-ab38-1dd6a8e41e54" />
 
+<p align="center">
+  <img src="images/your-image.png" alt="Descriptive alt text" width="400">
+  <br>
+  <sub><em>_Portrait of Neha Kale_ (detail, while in progress), Hazel Dooney 2023. Acrylic on linen with cedar stretcher, 54 x 54in. (137.16 x 137.16cm.)</em></sub>
+</p>
 
 [^1]: 'Hazy Days on La Trobe', _Westside News_ 29 October 1997 (p. 1).
 
