@@ -32,7 +32,7 @@ In 2023 Dooney’s essay 'The future of art fraud' was published by _Griffith Re
 
 From 2024 Dooney developed the concept and digital strategy for _Everything the artworld doesn't want you to know_ – a direct-subscription publication for Australia's leading art critic, John McDonald – and worked on major private portrait commissions.**[^28]** 
 
-At the end of the 2026 financial year, Hazel Dooney formally concluded her career as an artist and essayist, deleted all social media accounts and finalised all business operations in alignment with Australian Taxation Office requirements.
+At the end of the 2025–26 financial year, Hazel Dooney formally concluded her career as an artist and essayist, deleted all social media accounts and finalised all business operations in alignment with Australian Taxation Office requirements.
 
 <p align="center">
 <img width="100%" alt="Detail of Neha Kale portrait by Hazel Dooney 2023" src="https://github.com/user-attachments/assets/9a4874d5-319c-490b-ab38-1dd6a8e41e54" />
