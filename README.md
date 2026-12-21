@@ -6,7 +6,7 @@ Dooney’s early and mid-career paintings were a satirical reflection on the inf
 <p align="center">
 <img width="100%" alt="Detail of Neha Kale portrait by Hazel Dooney 2023" src="https://github.com/user-attachments/assets/9a4874d5-319c-490b-ab38-1dd6a8e41e54" />
   <br>
-  <sub><em>Portrait of Neha Kale</em> (detail, while in progress), Hazel Dooney 2023.**[^27]** </sub>
+  <sub><em>Portrait of Neha Kale</em> (detail, while in progress), Hazel Dooney 2023.**[^27]**</sub>
 </p>
  <br>
 
