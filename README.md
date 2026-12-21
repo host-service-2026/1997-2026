@@ -7,6 +7,7 @@ Dooney’s early and mid-career paintings were a satirical reflection on the inf
   <br>
   <sub><em>Portrait of Neha Kale</em> (detail, while in progress), Hazel Dooney 2023. Acrylic on linen with museum-grade cedar stretcher, 54 x 54in. or 137.16 x 137.16cm.</sub>
 </p>
+ <br>
 
 From 1997 to 2001 Dooney produced major artworks for six solo exhibitions. A photograph of Dooney in the studio at her family's home was featured on the front page of _Westside News_ ahead of her first exhibition at a local hall.**[^1]** She first received national attention in 1999, when one of her paintings was published in concurrent issues of _Vogue Australia_, _Belle_ and _Marie Claire_ magazines in response to a press release she sent independently.**[^2]**
 
