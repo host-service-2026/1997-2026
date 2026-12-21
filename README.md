@@ -3,6 +3,7 @@
   <br>
   <sub><em>Portrait of Neha Kale</em> (detail, while in progress), Hazel Dooney 2023. Acrylic on linen with museum-grade cedar stretcher, 54 x 54in. or 137.16 x 137.16cm.</sub>
 </p>
+ <br>
 
 Hazel Dooney was a fine artist, writer and strategist. She specialised in concept development, executive and stakeholder communications, private project execution, literary essays, and combining written and visual communication to simultaneously speak to multiple audiences online. Throughout her career she demonstrated prescient asymmetric digital strategy, developed and managed strategic networks, and managed intellectual property.
 
