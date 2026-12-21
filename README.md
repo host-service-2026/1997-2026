@@ -1,6 +1,7 @@
 Hazel Dooney was a fine artist, writer and strategist. She specialised in concept development, executive and stakeholder communications, private project execution, literary essays, and combining written and visual communication to simultaneously speak to multiple audiences online. Throughout her career she demonstrated prescient asymmetric digital strategy, developed and managed strategic networks, and managed intellectual property.
 
 Dooney’s early and mid-career paintings were a satirical reflection on the influence of advertising and popular culture, before both became interwoven with our lives via social media. These works were made with industrial materials and influenced by Tracey Moffatt, Cindy Sherman and Barbara Kruger. Her mature paintings were abstracts with subtle shifts in colour – executed in acrylic on linen and influenced by Agnes Martin and Mark Rothko – while her figurative 'pop' paintings evolved into nuanced contemporary portraiture, landscapes and still life, with the additional influences of Bridget Riley and Tamara de Lempicka.
+ <br>
 
 <p align="center">
 <img width="100%" alt="Detail of Neha Kale portrait by Hazel Dooney 2023" src="https://github.com/user-attachments/assets/9a4874d5-319c-490b-ab38-1dd6a8e41e54" />
