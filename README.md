@@ -1,13 +1,12 @@
+Hazel Dooney was a fine artist, writer and strategist. She specialised in concept development, executive and stakeholder communications, private project execution, literary essays, and combining written and visual communication to simultaneously speak to multiple audiences online. Throughout her career she demonstrated prescient asymmetric digital strategy, developed and managed strategic networks, and managed intellectual property.
+
+Dooney’s early and mid-career paintings were a satirical reflection on the influence of advertising and popular culture, before both became interwoven with our lives via social media. These works were made with industrial materials and influenced by Tracey Moffatt, Cindy Sherman and Barbara Kruger. Her mature paintings were abstracts with subtle shifts in colour – executed in acrylic on linen and influenced by Agnes Martin and Mark Rothko – while her figurative 'pop' paintings evolved into nuanced contemporary portraiture, landscapes and still life, with the additional influences of Bridget Riley and Tamara de Lempicka.
+
 <p align="center">
 <img width="100%" alt="Detail of Neha Kale portrait by Hazel Dooney 2023" src="https://github.com/user-attachments/assets/9a4874d5-319c-490b-ab38-1dd6a8e41e54" />
   <br>
   <sub><em>Portrait of Neha Kale</em> (detail, while in progress), Hazel Dooney 2023. Acrylic on linen with museum-grade cedar stretcher, 54 x 54in. or 137.16 x 137.16cm.</sub>
 </p>
- <br>
-
-Hazel Dooney was a fine artist, writer and strategist. She specialised in concept development, executive and stakeholder communications, private project execution, literary essays, and combining written and visual communication to simultaneously speak to multiple audiences online. Throughout her career she demonstrated prescient asymmetric digital strategy, developed and managed strategic networks, and managed intellectual property.
-
-Dooney’s early and mid-career paintings were a satirical reflection on the influence of advertising and popular culture, before both became interwoven with our lives via social media. These works were made with industrial materials and influenced by Tracey Moffatt, Cindy Sherman and Barbara Kruger. Her mature paintings were abstracts with subtle shifts in colour – executed in acrylic on linen and influenced by Agnes Martin and Mark Rothko – while her figurative 'pop' paintings evolved into nuanced contemporary portraiture, landscapes and still life, with the additional influences of Bridget Riley and Tamara de Lempicka.
 
 From 1997 to 2001 Dooney produced major artworks for six solo exhibitions. A photograph of Dooney in the studio at her family's home was featured on the front page of _Westside News_ ahead of her first exhibition at a local hall.**[^1]** She first received national attention in 1999, when one of her paintings was published in concurrent issues of _Vogue Australia_, _Belle_ and _Marie Claire_ magazines in response to a press release she sent independently.**[^2]**
 
