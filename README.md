@@ -83,7 +83,7 @@ At the end of the 2025–26 financial year, Hazel Dooney formally concluded her 
 
 [^21]: Gottgens, Carla. 'Ten Dicta for Young Women Who Are Artists by Hazel Dooney', City of Melbourne Public Art Commission, Royal Lane & Bourke Street, Melbourne, November 2013: <https://www.youtube.com/watch?v=M3U8kFvwiuE>
 
-[^22]: Biographical profiles published in 2013 contained inaccuracies regarding Hazel Dooney's medical history, incorrectly citing a bipolar diagnosis at age 16 and in 2000 without medical verification. Following these publications Dooney also concluded her association with O'Hanlon, who was not her representative.
+[^22]: Biographical profiles published in 2013 contained inaccuracies regarding Hazel Dooney's medical history, incorrectly citing a bipolar diagnosis at age 16 and in 2000 without medical verification. Following these publications Dooney also concluded her association with O'Hanlon, who was not her representative or collaborator.
 
 [^23]: Smith, Aliki. 'Hazel Dooney', _She Shoots Film_ Issue No. 3 _Metamorphosis_ (Ed. Aliki Smith; Senior Ed. Nina De Goldi Way), December 2018 (pp. 76-85 and back cover): <https://web.archive.org/web/20261215233843/https://www.sheshootsfilm.photography/magazine>
 
