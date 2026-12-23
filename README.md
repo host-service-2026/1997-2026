@@ -55,7 +55,7 @@ At the end of the 2025–26 financial year, Hazel Dooney formally concluded her 
 
 [^7]: Designed by Kate Linton, software engineering by Petras Surna of Yart Pty Ltd.
 
-[^8]: Ahmed, Nabila. 'State-of-the-art selling rivals play to the galleries', _The Age_, _Business_ (Ed. Michael Short), 5 July 2006 (pp. 1-2): <https://www.theage.com.au/technology/state-of-the-art-selling-rivals-traditional-play-to-the-gallery-20060705-ge2ne0.html> (correction: Hazel Dooney commissioned her website prior to meeting O’Hanlon, who was an existing collector of her work, not a mentor).
+[^8]: Ahmed, Nabila. 'State-of-the-art selling rivals play to the galleries', _The Age_, _Business_ (Ed. Michael Short), 5 July 2006 (pp. 1-2): <https://www.theage.com.au/technology/state-of-the-art-selling-rivals-traditional-play-to-the-gallery-20060705-ge2ne0.html> (correction: Hazel Dooney commissioned her website prior to meeting O’Hanlon, who was an existing collector of her work, not a mentor or collaborator).
 
 [^9]: Crawford, Ashley. 'Hazel Dooney', _The Sunday Age Preview_, 16 July 2006 (p. 25): <https://www.theage.com.au/entertainment/art-and-design/hazel-dooney-and-creed-ohanlon-20060717-ge2qd9.html> 
 
