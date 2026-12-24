@@ -1,3 +1,6 @@
 source "https://rubygems.org"
 gem "jekyll", "~> 4.3"
 gem "jekyll-remote-theme"
+gem "bigdecimal"
+gem "csv"
+gem "base64"
