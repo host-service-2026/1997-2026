@@ -49,7 +49,7 @@ At the end of the 2025–26 financial year, Hazel Dooney formally concluded her 
 
 [^4]: McDonald, John. 'Incident at William Creek', _The Australian Financial Review_, 28 November 2002 (p. 64): <https://www.afr.com/life-and-luxury/arts-and-culture/incident-at-william-creek-20021128-jkmbp>
 
-[^5]: McGregor, Ken; Ho, Hari; Crawford, Ashley. _William Creek & Beyond: Australian artists explore the outback. Jason Benjamin, Hazel Dooney, Robert Jacks, David Larwill, Jeff Makin, John Olsen, Rodney Pople, Mark Schaller, Andrew Sibley, Tim Storrier_. Craftsman House Imprint, 28 November 2002. ISBN-13: 978-1877004261 
+[^5]: McGregor, Ken; Ho, Hari; Crawford, Ashley. _William Creek & Beyond: Australian artists explore the outback. Jason Benjamin, Hazel Dooney, Robert Jacks, David Larwill, Jeff Makin, John Olsen, Rodney Pople, Mark Schaller, Andrew Sibley, Tim Storrier_. Craftsman House Imprint, 28 November 2002. ISBN-13: 978-1877004261.
 
 [^6]: Jones, Liz; Day, Jenny. _The View From Here: Australian artists explore the desert. Jason Benjamin, Hazel Dooney, Robert Jacks, David Larwill, Jeff Makin, John Olsen, Rodney Pople, Mark Schaller, Andrew Sibley, Tim Storrier_. Sydney: ABC TV / Screen Australia, 2002.
 
@@ -63,13 +63,13 @@ At the end of the 2025–26 financial year, Hazel Dooney formally concluded her 
 
 [^11]: Condon, Matthew. 'Self portrait', _QWeekend_, _The Courier Mail_, 23–24 September 2006 (pp. 24-27). Photograph by Russell Shakespeare.
 
-[^12]: Press, Clare. 'Australia’s Most Wanted', _Vogue Australia_, December 2007 (p. 238, p. 252). Photograph by Hugh Stewart; stylist Jennifer Smit; hair, makeup and grooming Sam Correy.
+[^12]: Press, Clare. 'Australia’s Most Wanted', _Vogue Australia_, December 2007 (pp. 238, 252). Photograph by Hugh Stewart; stylist Jennifer Smit; hair, makeup and grooming Sam Correy.
 
-[^13]: Christie's London Live Auction 7482, _Modern and Contemporary Australian Art Including Works by New Zealand and South African Artists_, closed 12 December 2007. _Sports Babe (Tennis)_, signed and dated 'DOONEY 2000' (lower left), enamel on board, unframed, 39½ x 59in. (100.3 x 149.8cm.), price realised 10,000 GBP (23,000 AUD approx.): <https://www.christies.com/en/lot/lot-5007638>
+[^13]: Christie's London Live Auction 7482, _Modern and Contemporary Australian Art Including Works by New Zealand and South African Artists_, closed 12 December 2007. _Sports Babe (Tennis)_, signed and dated 'DOONEY 2000' (lower left), enamel on board, unframed, 39½ x 59 in. (100.3 x 149.8 cm.), price realised 10,000 GBP (23,000 AUD approx.): <https://www.christies.com/en/lot/lot-5007638>
 
-[^14]: Christie's London Live Auction 7482, _Modern and Contemporary Australian Art Including Works by New Zealand and South African Artists_, closed 12 December 2007. _Sports Babe (Cricket)_, signed and dated 'DOONEY 2005' (lower left), acrylic with high gloss enamel and reflective vinyl on board, unframed, 39½ x 59in. (100.3 x 149.8cm.), price realised 10,000 GBP (23,000 AUD approx.): <https://www.christies.com/en/lot/lot-5007639>
+[^14]: Christie's London Live Auction 7482, _Modern and Contemporary Australian Art Including Works by New Zealand and South African Artists_, closed 12 December 2007. _Sports Babe (Cricket)_, signed and dated 'DOONEY 2005' (lower left), acrylic with high gloss enamel and reflective vinyl on board, unframed, 39½ x 59 in. (100.3 x 149.8 cm.), price realised 10,000 GBP (23,000 AUD approx.): <https://www.christies.com/en/lot/lot-5007639>
 
-[^15]: Christie's London Live Auction 7653, _Modern and Contemporary Australian and South African Art_, closed 16 December 2008. _Dangerous Career Babe: The Aviatrix_, signed 'DOONEY 2008' (lower left), high gloss enamel on custom-made board, 63 x 82 5/8in. (160 x 209.5cm.), price realised 14,375 GBP (32,200 AUD approx.): <https://www.christies.com/en/lot/lot-5167286>
+[^15]: Christie's London Live Auction 7653, _Modern and Contemporary Australian and South African Art_, closed 16 December 2008. _Dangerous Career Babe: The Aviatrix_, signed 'DOONEY 2008' (lower left), high gloss enamel on custom-made board, 63 x 82 5/8 in. (160 x 209.5 cm.), price realised 14,375 GBP (32,200 AUD approx.): <https://www.christies.com/en/lot/lot-5167286>
 
 [^16]: Clegg, Stewart; Carter, Chris; Kornberger, Martin; Schweitzer, Jochen. 'In Practice: Hazel Dooney – Not a hard sell', case study in the 'Strategic Networks' section of _Strategy: Theory and Practice_. SAGE Publications Ltd, 2011 (pp. 269-270). ISBN-13: 978-1849201520.
 
@@ -93,7 +93,7 @@ At the end of the 2025–26 financial year, Hazel Dooney formally concluded her 
 
 [^26]: Dooney, Hazel. 'The future of art fraud', _Counterfeit Culture_, _Griffith Review_ Edition 79 (Ed. Carody Culver). 7 February 2023 (pp. 111-117). ISBN: 978-1-922212-80-1.
 
-[^27]: _Portrait of Neha Kale_, Hazel Dooney 2023. Acrylic on linen with cedar stretcher, 54 x 54in. (137.16 x 137.16cm.).
+[^27]: _Portrait of Neha Kale_, Hazel Dooney 2023. Acrylic on linen with cedar stretcher, 54 x 54 in. (137.16 x 137.16 cm.).
 
 [^28]: McDonald, John. _Everything the artworld doesn't want you to know_. Concept and digital strategy by Hazel Dooney, 2024: <https://www.everythingthe.com>
 
